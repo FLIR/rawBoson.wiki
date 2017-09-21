@@ -1,0 +1,3 @@
+- In order to build just do: **_make_**
+- if everything goes well output is: **_rawBoson_**
+- To clean objects do: **_make clean_**
