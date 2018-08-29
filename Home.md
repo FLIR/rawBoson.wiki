@@ -5,7 +5,7 @@ This package doesn't contain the Boson-ICD, in order to get one please refer to 
 [FLIR Boson](http://www.flir.com/cores/boson/)
 
 It is assuming that Boson has the USB-VPC module that connects to a PC.
-[Boson VPC module] (https://www.flir.com/products/421-0061-00_vpc)
+[Boson VPC module](https://www.flir.com/products/421-0061-00_vpc)
 
 It gets a function and its parameters, converts that to FSLP protocol and sends it through serial.
 
